@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Signup</title>
+    <link rel="stylesheet" href="../css/login.css">
+
+    <!-- AOS Library (Optional for animations) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <!-- LOGIN FORM -->
+    <div class="form-box login-box" id="loginBox" data-aos="zoom-in">
+        <h2>Welcome Back</h2>
+        <p>Login to continue your fitness journey</p>
+
+        <input type="email" placeholder="Email Address">
+        <input type="password" placeholder="Password">
+
+        <button class="btn" onclick="loginUser()">Login</button>
+
+
+        <p class="toggle-text">Don’t have an account?
+            <a onclick="showSignup()">Create Now</a>
+        </p>
+    </div>
+
+    <!-- SIGNUP FORM -->
+    <div class="form-box signup-box" id="signupBox" data-aos="zoom-in">
+        <h2>Create Account</h2>
+        <p>Join us and start your fitness transformation</p>
+
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email Address">
+        <input type="password" placeholder="Password">
+
+        <button class="btn">Sign Up</button>
+
+        <p class="toggle-text">Already have an account?
+            <a onclick="showLogin()">Login</a>
+        </p>
+    </div>
+
+</div>
+
+<script>
+
+    let loginBox = document.getElementById("loginBox");
+    let signupBox = document.getElementById("signupBox");
+
+    function showSignup() {
+        loginBox.style.display = "none";
+        signupBox.style.display = "flex";
+    }
+
+    function showLogin() {
+        signupBox.style.display = "none";
+        loginBox.style.display = "flex";
+    }
+
+    function loginUser(){
+      window.location.href = "index.html"
+    }
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>

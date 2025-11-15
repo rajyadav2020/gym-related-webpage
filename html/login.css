@@ -3,7 +3,7 @@ body {
   margin: 0;
   padding: 0;
   height: 100vh;
-  background: url('../image/video-banner\ copy.jpg') no-repeat center/cover;
+  background: url('./video-banner\ copy.jpg') no-repeat center/cover;
   display: flex;
   justify-content: center;
   align-items: center;

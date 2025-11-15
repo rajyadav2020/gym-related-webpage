@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Page Background Video</title>
+    <link rel="stylesheet" href="../css/index.css">
+ 
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+
+    
+    <video autoplay muted loop playsinline id="bgVideo">
+        <source src="../image/6388427-uhd_3840_2160_25fps.mp4" type="video/mp4">
+    </video>
+
+    <header>
+        <div class="logo">Zenith<span>.</span></div>
+
+        <nav>
+            <a href="#" style="color: orangered; ">Home</a>
+            <a href="#" style="color: orangered; " >About Us</a>
+            <a href="#" style="color: orangered; ">All Course</a>
+            <a href="#" style="color: orangered; ">Blog</a>
+            <a href="#" style="color: orangered; ">Contact</a>
+        </nav>
+
+        <button class="signup-btn" onclick="window.location.href='login.html'">Sign Up</button>
+
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h5>FITNESS & NUTRITION</h5>
+            <h1>This life style for your fitness, not only diet.</h1>
+            <p>It has survived not only five centuries but also</p>
+            <button class="start-btn">Start Course</button>
+        </div>
+    </section>
+
+
+    <section class="pricing">
+
+      <h2 class="pricing-title" data-aos="fade-up">Our Plans & Pricing</h2>
+      <p class="pricing-sub" data-aos="fade-up">Choose the plan that fits your fitness goals</p>
+  
+      <div class="pricing-container">
+  
+          <!-- Basic Plan -->
+          <div class="price-card" data-aos="fade-right">
+              <h3>Basic Plan</h3>
+              <h1>₹999<span>/month</span></h1>
+              <ul>
+                  <li>Gym Access</li>
+                  <li>Locker Facility</li>
+                  <li>1 Trainer Session</li>
+              </ul>
+              <button>Choose Plan</button>
+          </div>
+  
+          <!-- Standard Plan -->
+          <div class="price-card popular" data-aos="zoom-in">
+              <div class="tag">Most Popular</div>
+              <h3>Standard Plan</h3>
+              <h1>₹1499<span>/month</span></h1>
+              <ul>
+                  <li>Gym + Cardio Zone</li>
+                  <li>5 Trainer Sessions</li>
+                  <li>Diet Consultation</li>
+              </ul>
+              <button>Choose Plan</button>
+          </div>
+  
+          <!-- Premium Plan -->
+          <div class="price-card" data-aos="fade-left">
+              <h3>Premium Plan</h3>
+              <h1>₹2499<span>/month</span></h1>
+              <ul>
+                  <li>Full Access</li>
+                  <li>Personal Trainer</li>
+                  <li>Custom Diet Plan</li>
+              </ul>
+              <button>Choose Plan</button>
+          </div>
+  
+      </div>
+  </section>
+
+  <section class="blogs">
+
+    <h2 class="blog-title" data-aos="fade-up">Latest Fitness Blogs</h2>
+    <p class="blog-sub" data-aos="fade-up">Stay updated with fitness tips, workout guides & nutrition insights</p>
+
+    <div class="blogs-container">
+
+        <!-- BLOG CARD 1 -->
+        <div class="blog-card" data-aos="fade-right">
+            <div class="blog-img">
+                <img src="../image/blog-1.jpg" alt="Blog">
+                <div class="gradient-overlay"></div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-tag">Workout</span>
+                <h3>5 Best Exercises to Build Muscle Faster</h3>
+                <p>Learn effective science-backed workouts to boost muscle growth.</p>
+                <button class="read-more">Read More</button>
+            </div>
+        </div>
+
+        <!-- BLOG CARD 2 -->
+        <div class="blog-card" data-aos="fade-up">
+            <div class="blog-img">
+                <img src="../image/blog-2.jpg" alt="Blog">
+                <div class="gradient-overlay"></div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-tag">Nutrition</span>
+                <h3>Healthy Meals to Improve Your Daily Energy</h3>
+                <p>Discover meals that fuel your body and help maintain a healthy lifestyle.</p>
+                <button class="read-more">Read More</button>
+            </div>
+        </div>
+
+        <!-- BLOG CARD 3 -->
+        <div class="blog-card" data-aos="fade-left">
+            <div class="blog-img">
+                <img src="../image/blog-3.jpg" alt="Blog">
+                <div class="gradient-overlay"></div>
+            </div>
+            <div class="blog-content">
+                <span class="blog-tag">Yoga</span>
+                <h3>10-Min Yoga Routine for Busy People</h3>
+                <p>A simple and effective yoga routine you can do anytime, anywhere.</p>
+                <button class="read-more">Read More</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="classes-section">
+
+  <div class="classes-badge" data-aos="fade-down">OUR CLASSES</div>
+  <h2 class="classes-title" data-aos="fade-up">Fitness Classes For Every Goal</h2>
+
+  <div class="classes-container">
+
+     
+      <div class="class-card" data-aos="fade-right">
+          <img src="../image/class-1.jpg" alt="Class Image">
+
+          <div class="class-info">
+              <div class="class-icon">💪</div>
+              <h3>Weight Lifting</h3>
+              <p>The act of lifting heavy objects,such as dumbells or barbells,to build strength nad Improve fitness.</p>
+
+              <div class="progress-row">
+                  <span>Class Full</span>
+                  <span>85%</span>
+              </div>
+
+              <div class="progress-bar">
+                  <div class="progress-fill" style="width: 85%;"></div>
+              </div>
+          </div>
+      </div>
+
+      
+      <div class="class-card" data-aos="fade-up">
+          <img src="../image/class-2.jpg" alt="Class Image">
+
+          <div class="class-info">
+              <div class="class-icon">🚴‍♂️</div>
+              <h3>Cardio & Strength</h3>
+              <p>Cardio involves rhythmic activities that increase heart ratea and breathing to improve heart and lung health. </p>
+
+              <div class="progress-row">
+                  <span>Class Full</span>
+                  <span>70%</span>
+              </div>
+
+              <div class="progress-bar">
+                  <div class="progress-fill" style="width: 70%;"></div>
+              </div>
+          </div>
+      </div>
+
+      <div class="class-card" data-aos="fade-left">
+          <img src="../image/class-3.jpg" alt="Class Image">
+
+          <div class="class-info">
+              <div class="class-icon">🧘‍♀️</div>
+              <h3>Power Yoga</h3>
+              <p>A vigorous, fitness-based style of yoga that involves flowing movements,strength-building poses.</p>
+
+              <div class="progress-row">
+                  <span>Class Full</span>
+                  <span>90%</span>
+              </div>
+
+              <div class="progress-bar">
+                  <div class="progress-fill" style="width: 90%;"></div>
+              </div>
+          </div>
+      </div>
+
+  </div>
+
+</section>
+
+<section class="gallery-section">
+
+  <h2 class="gallery-title" data-aos="fade-up">Our Gym Gallery</h2>
+  <p class="gallery-sub" data-aos="fade-up">
+      Explore our workouts, equipment, ambience & training sessions
+  </p>
+
+  <div class="gallery-grid">
+
+   
+      <div class="gallery-item" data-aos="zoom-in">
+          <img src="../image/pexels-anush-1431282.jpg" alt="Gym Image">
+          <div class="gallery-overlay">Workout Zone</div>
+      </div>
+
+     
+      <div class="gallery-item tall" data-aos="zoom-in">
+          <img src="../image/pexels-leonmart-1552242.jpg" alt="Gym Image">
+          <div class="gallery-overlay">Fitness Studio</div>
+      </div>
+
+
+      <div class="gallery-item wide" data-aos="zoom-in">
+          <img src="../image/pexels-leonmart-1552252.jpg" alt="Gym Image">
+          <div class="gallery-overlay">Cardio Floor</div>
+      </div>
+
+    
+      <div class="gallery-item" data-aos="zoom-in">
+          <img src="../image/pexels-victorfreitas-791763.jpg" alt="Gym Image">
+          <div class="gallery-overlay">Crossfit Area</div>
+      </div>
+
+      <div class="gallery-item" data-aos="zoom-in">
+          <img src="../image/pexels-willpicturethis-1954524.jpg" alt="Gym Image">
+          <div class="gallery-overlay">Dumbbell Zone</div>
+      </div>
+
+
+
+  </div>
+</section>
+
+
+
+<footer class="footer">
+
+  <!-- MAIN FOOTER CONTENT -->
+  <div class="footer-container">
+
+    
+      <div class="footer-col">
+          <h2 class="footer-logo"><span class="logo-icon">✚</span> Zenith</h2>
+
+
+          <div class="footer-hours">
+              <div>
+                  <strong>Monday - Friday</strong><br>
+                  7:00AM – 10:00PM
+              </div>
+
+              <div style="margin-top: 15px;">
+                  <strong>Saturday - Sunday</strong><br>
+                  7:00AM – 2:00PM
+              </div>
+          </div>
+      </div>
+
+      <!-- COLUMN 2 -->
+      <div class="footer-col">
+          <h3 class="footer-heading">Our Links</h3>
+          <ul class="footer-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Classes</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Contact Us</a></li>
+          </ul>
+      </div>
+
+      <!-- COLUMN 3 -->
+      <div class="footer-col">
+          <h3 class="footer-heading">Contact Us</h3>
+
+          <div class="footer-contact">
+              <div class="icon">📍</div>
+              <p>Noida</p>
+          </div>
+
+          <div class="footer-contact">
+              <div class="icon">📞</div>
+              <p>1800-121-3637 </p>
+          </div>
+
+          <div class="footer-contact">
+              <div class="icon">✉️</div>
+              <p>info@Zenith.com <br> services@Zenith.com</p>
+          </div>
+      </div>
+
+      <!-- COLUMN 4 -->
+      <div class="footer-col">
+          <h3 class="footer-heading">Our Newsletter</h3>
+
+          <div class="newsletter-box">
+              <input type="email" placeholder="Email Address">
+              <button class="newsletter-btn">➜</button>
+          </div>
+
+          <div class="footer-social">
+              <div class="social-icon">👍</div>
+              <div class="social-icon">📸</div>
+              <div class="social-icon">🐦</div>
+          </div>
+      </div>
+
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="footer-bottom">
+      <p>© 2025 Zenith. All Rights Reserved</p>
+
+      <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Condition</a>
+      </div>
+  </div>
+
+  <!-- SCROLL TO TOP BUTTON -->
+  <div class="scroll-top" onclick="scrollToTop()">⬆</div>
+
+</footer>
+
+
+
+
+  
+
+</body>
+
+<!-- LIGHTBOX VIEW -->
+<div id="lightbox">
+  <span id="lightbox-close">×</span>
+  <img id="lightbox-img" src="">
+</div>
+
+<script>
+const galleryItems = document.querySelectorAll(".gallery-item img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const closeBtn = document.getElementById("lightbox-close");
+
+galleryItems.forEach(img => {
+  img.addEventListener("click", () => {
+      lightbox.style.display = "flex";
+      lightboxImg.src = img.src;
+  });
+});
+
+closeBtn.addEventListener("click", () => {
+  lightbox.style.display = "none";
+});
+</script>
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,   /* animation speed */
+    once: false       /* animate every time user scrolls */
+  });
+
+  window.addEventListener("scroll", () => {
+    const scroll = window.scrollY * 0.25;  // parallax speed
+    document.documentElement.style.setProperty("--scroll", scroll + "px");
+  });
+
+  function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+</script>
+
+</html>

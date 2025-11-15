@@ -1,0 +1,91 @@
+/* Background */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: url('../image/video-banner\ copy.jpg') no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* GLASS EFFECT CONTAINER */
+.auth-container {
+  width: 380px;
+  padding: 40px 30px;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 25px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+/* FORM BOX */
+.form-box {
+  display: none;
+  flex-direction: column;
+  animation: fadeIn 0.6s ease;
+}
+
+.form-box h2 {
+  color: white;
+  margin-bottom: 5px;
+  font-size: 28px;
+}
+
+.form-box p {
+  color: #ddd;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* INPUT FIELDS */
+input {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  width: 100%;
+  margin-bottom: 15px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.btn {
+  background: #ff4b1f;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.btn:hover {
+  background: #e04018;
+}
+
+/* TOGGLE TEXT */
+.toggle-text {
+  color: #ddd;
+  font-size: 14px;
+}
+
+.toggle-text a {
+  color: #ff4b1f;
+  cursor: pointer;
+}
+
+/* SHOW LOGIN BY DEFAULT */
+.login-box {
+  display: flex;
+}
+
+/* FADE ANIMATION */
+@keyframes fadeIn {
+  from {opacity: 0; transform: scale(0.95);}
+  to {opacity: 1; transform: scale(1);}
+}

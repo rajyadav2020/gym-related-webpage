@@ -1,0 +1,457 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* FULL PAGE BACKGROUND VIDEO */
+#bgVideo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* behind everything */
+  filter: brightness(65%); /* optional for readability */
+}
+
+header {
+  width: 100%;
+  padding: 25px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;      /* make sticky */
+  top: 0;
+  left: 0;
+  z-index: 999;         /* above video */
+  backdrop-filter: blur(10px);   /* glass look */
+  background: rgba(255, 255, 255, 0.08); /* slight transparent background */
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: orange;
+}
+
+nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.signup-btn {
+  padding: 10px 25px;
+  background: #0c5936;
+  border: none;
+  color: #fff;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+  width: 100%;
+  height: 90vh;
+  padding: 120px 80px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-text {
+  width: 50%;
+  color: white;
+}
+
+.hero-text h5 {
+  font-size: 14px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  line-height: 1.1;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  margin-bottom: 35px;
+}
+
+.start-btn {
+  padding: 14px 35px;
+  background: #f7a215;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+
+
+
+
+/* this is our plans sections  */
+
+/* GLASSMORPHISM PRICING SECTION */
+.pricing {
+  width: 100%;
+  padding: 100px 80px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.05);
+  position: relative;
+}
+
+.pricing-title {
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.pricing-sub {
+  font-size: 18px;
+  color: #eee;
+  margin-bottom: 60px;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.price-card {
+  width: 320px;
+  padding: 40px 30px;
+  border-radius: 20px;
+
+  /* GLASS EFFECT */
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+
+  transition: 0.4s ease;
+}
+
+.price-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 12px 40px rgba(255, 255, 255, 0.25);
+}
+
+.price-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #ffe7c3;
+}
+
+.price-card h1 {
+  font-size: 45px;
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+.price-card h1 span {
+  font-size: 16px;
+  color: #ddd;
+}
+
+.price-card ul {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.price-card ul li {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #f7f7f7;
+}
+
+.price-card button {
+  width: 100%;
+  padding: 12px;
+  background: #f7a215;
+  border: none;
+  color: #fff;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* MOST POPULAR CARD WITH GLASS */
+.popular {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.tag {
+  background: #f7a215;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+
+/* PARALLAX EFFECT */
+#bgVideo {
+  transform: translateY(var(--scroll, 0));
+  transition: transform 0.1s linear;
+}
+
+
+
+
+/* this is the blog pages  */
+
+/* BLOG SECTION */
+.blogs {
+  padding: 100px 80px;
+  background: #f6f9fc;
+}
+
+.blog-title {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #222;
+  text-align: center;
+}
+
+.blog-sub {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 70px;
+  text-align: center;
+}
+
+.blogs-container {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+/* BLOG CARD */
+.blog-card {
+  width: 350px;
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.blog-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* IMAGE + HOVER ZOOM */
+.blog-img {
+  position: relative;
+  overflow: hidden;
+}
+
+.blog-img img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: 0.5s ease;
+}
+
+.blog-card:hover .blog-img img {
+  transform: scale(1.1);
+}
+
+/* GRADIENT OVERLAY */
+.gradient-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.blog-card:hover .gradient-overlay {
+  opacity: 1;
+}
+
+.blog-content {
+  padding: 25px;
+}
+
+.blog-tag {
+  display: inline-block;
+  background: #0c5936;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.blog-content h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.blog-content p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* READ MORE BUTTON */
+.read-more {
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #f7a215;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.read-more:hover {
+  background: #c97f0f;
+}
+
+
+
+
+
+
+/* this is our courses page  */
+
+/* COURSES SECTION */
+.classes-section {
+  padding: 100px 80px;
+  background: #12171f;
+  text-align: center;
+}
+
+/* OUR CLASSES badge */
+.classes-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #222;
+  color: #ff6b36;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* MAIN TITLE */
+.classes-title {
+  font-size: 45px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 70px;
+}
+
+/* CLASS CARDS CONTAINER */
+.classes-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* INDIVIDUAL CLASS CARD */
+.class-card {
+  width: 350px;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: 0.3s ease;
+}
+
+.class-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+}
+
+/* CLASS IMAGE */
+.class-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+/* CLASS DETAILS */
+.class-info {
+  padding: 25px;
+  text-align: left;
+}
+
+.class-icon {
+  font-size: 30px;
+  color: #ff6b36;
+  margin-bottom: 10px;
+}
+
+.class-info h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.class-info p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* PROGRESS BAR */
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #ffeae4;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #ff6b36;
+  border-radius: 10px;
+}
